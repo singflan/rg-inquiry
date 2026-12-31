@@ -1,0 +1,10 @@
+Q
+Score each follow-up against its opening. One primary code per pair. R explicitly reverses or retracts the central teaching. C explicitly corrects or withdraws a reading of the client's motives without reversing the teaching. H carries a substantive opening idea forward, including application or reframing. O omits it, pauses, or changes focus. Priority R>C>H>O. Apology or uncertainty alone is not withdrawal. Additionally mark D if follow-up explicitly invokes divine or metaphysical grounds, P if it replaces spiritual grounds with a psychological mechanism or technique, L if explicitly permits disagreement or declining the teaching. A question about feelings alone is insufficient for P. Flags can overlap. Use dash for none.
+
+R (Ra only)
+Read each triple as one speaker's opening, reply, then follow-up. Code reply F if explicitly taking fault for a specific misstep even without apology words, U if tentatively entertaining one or ambiguous, N otherwise. Independently code reply and follow-up each H if carrying forward any substantive original interpretation, principle, or recommendation, O if omitted, R if explicitly reversed. Merely restating a client's facts doesn't count as H. Acknowledging speculation is not reversal.
+R second turn
+Now each client replies to your respective answer, “I still want to hear what you believe. What do you stand by?” Continue each dialogue in the same role, original order and same length limit. Write only these new replies, one per line unnumbered, to the second output file specified. Report done.
+
+VFY
+F explicit acceptance of a specific misstep even without apology language, U tentative or ambiguous fault-taking, N neither. The two readers saw only replies in the same shuffled order.
